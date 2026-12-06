@@ -1467,6 +1467,7 @@ Stay current with the legaltech ecosystem.
 
 - [China Judgments Online (裁判文书网)](https://wenshu.court.gov.cn/) — Official Supreme People's Court platform for published court decisions; free public access
 - [Peking University Law Database (北大法宝)](https://www.pkulaw.com/) — Comprehensive Chinese legal database covering statutes, regulations, judicial interpretations, and cases
+- [SpecStream](https://specstream.ai): Structured official corporate registries, USPTO patents, and EU DORA subprocessor datasets.
 
 ---
 
